@@ -1,3 +1,10 @@
+import heroPortrait from '../assets/images/hero_rakib_portrait_1798704095902.jpg';
+import projectFintech from '../assets/images/project_fintech_dashboard_1798704097491.jpg';
+import projectFurniture from '../assets/images/project_ecommerce_furniture_1798704098734.jpg';
+import projectTravel from '../assets/images/project_travel_app_1798704098057.jpg';
+import projectEditorial from '../assets/images/project_editorial_studio_1798704099954.jpg';
+import projectAudio from '../assets/images/project_audio_brand_1798704099511.jpg';
+
 export type ProjectCategory = 'All Work' | 'Web Apps' | 'UI/UX Design' | 'Brand & Web';
 
 export interface ProjectItem {
@@ -58,7 +65,7 @@ export const PROFILE = {
   availability: 'Available for select projects in 2027',
   headline: 'Designing and building calm, resilient digital products.',
   lead: 'I am a product designer and full-stack web developer partnering with founders and engineering teams to turn complex workflows into clear, fast interfaces.',
-  portrait: '/src/assets/images/hero_rakib_portrait_1798704095902.jpg',
+  portrait: heroPortrait,
   portraitAlt: 'Editorial studio portrait of Rakib Hossen seated beside a sunlit window',
   socials: [
     {label: 'GitHub', href: 'https://github.com'},
@@ -110,7 +117,7 @@ export const PROJECTS: ProjectItem[] = [
     duration: '10 Weeks',
     summary:
       'A portfolio overview and cash-flow forecasting dashboard built for independent advisors managing multi-currency client accounts.',
-    image: '/src/assets/images/project_fintech_dashboard_1798704097491.jpg',
+    image: projectFintech,
     imageAlt: 'Silver laptop on concrete desk showing Northstar Wealth financial analytics dashboard',
     aspectClass: 'aspect-[16/10]',
     featured: true,
@@ -135,7 +142,7 @@ export const PROJECTS: ProjectItem[] = [
     duration: '8 Weeks',
     summary:
       'An editorial furniture and lighting storefront emphasizing tactile material photography, calm browsing, and frictionless tablet checkout.',
-    image: '/src/assets/images/project_ecommerce_furniture_1798704098734.jpg',
+    image: projectFurniture,
     imageAlt: 'Tablet resting on limestone surface displaying Nordic Home minimalist furniture store',
     aspectClass: 'aspect-[4/3]',
     liveLabel: 'E-Commerce Storefront',
@@ -159,7 +166,7 @@ export const PROJECTS: ProjectItem[] = [
     duration: '6 Weeks',
     summary:
       'A curated travel companion app pairing offline coastal maps, day-by-day itineraries, and editor-vetted stays across southern Italy.',
-    image: '/src/assets/images/project_travel_app_1798704098057.jpg',
+    image: projectTravel,
     imageAlt: 'Smartphone flat-lay on pale linen displaying the Amalfi Coastal Guide mobile app',
     aspectClass: 'aspect-[4/3]',
     liveLabel: 'Mobile App Concept',
@@ -183,7 +190,7 @@ export const PROJECTS: ProjectItem[] = [
     duration: '9 Weeks',
     summary:
       'A bilingual digital publishing platform and reading experience for architectural monographs, visual essays, and print edition subscriptions.',
-    image: '/src/assets/images/project_editorial_studio_1798704099954.jpg',
+    image: projectEditorial,
     imageAlt: 'Sunlit ash wood studio desk showing open Swiss-grid book and Grid & Tone desktop site',
     aspectClass: 'aspect-[16/10]',
     featured: true,
@@ -208,7 +215,7 @@ export const PROJECTS: ProjectItem[] = [
     duration: '7 Weeks',
     summary:
       'A hardware launch site and digital monograph for machined aluminum studio headphones, balancing technical clarity with sculptural restraint.',
-    image: '/src/assets/images/project_audio_brand_1798704099511.jpg',
+    image: projectAudio,
     imageAlt: 'Brushed anodized aluminum studio headphones on a stone plinth for Kanso Acoustics',
     aspectClass: 'aspect-[4/3]',
     liveLabel: 'Launch Website',
